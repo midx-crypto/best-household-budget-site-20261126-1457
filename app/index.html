@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pantry Ledger — Household Budget for the Marlowe Family</title>
+<meta name="description" content="A working household budget site for the Marlowe family: dashboard, transactions, budgets, savings goals, bills and reports for November 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">PL</span><span class="brand-text">The Pantry Ledger<small>Marlowe household &middot; November 2026</small></span></a>
+    <nav id="nav" class="main-nav" aria-label="Main navigation">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>The Pantry Ledger keeps the Marlowe household&rsquo;s money in one place. Figures are stored on this device only; nothing leaves it.</p>
+    <p><button class="btn small ghost" id="reset-data">Reset demo data</button></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
